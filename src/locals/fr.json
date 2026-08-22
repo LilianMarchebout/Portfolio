@@ -6,14 +6,18 @@
   },
   "home": {
     "title": "Mes Projets",
-    "text": "Ces projets sont uniquement des projets personnels fait sur mon temps libre, ce ne sont en aucun cas des projets de fac ou d'école.",
+    "text": "Voici une sélection de projets personnels réalisés sur mon temps libre, parmi ceux que j'ai choisi de mettre en avant sur ce portfolio.",
     "viewProject": "Voir le projet"
   },
   "about": {
     "title": "À propos de moi",
-    "intro": "Je suis Lilian Marchebout, étudiant en Master 1 Informatique, parcours Conception Logicielle à l'Université de Poitiers. Depuis mon lycée, j'ai développé une passion pour l'informatique, ce qui m'a poussé à me spécialiser dans le développement backend.",
-    "goal": "Mon objectif professionnel est de travailler dans le secteur de la recherche, où je pourrais utiliser l'informatique pour résoudre des problèmes complexes dans des domaines tels que la biologie computationnelle, les simulations physiques ou d'autres applications scientifiques.",
-    "interest": "Je suis particulièrement intéressé par l'utilisation de l'informatique pour modéliser et analyser des phénomènes scientifiques complexes, en mettant l'accent sur l'efficacité des systèmes et la précision des résultats. Mon ambition est de rejoindre un projet de recherche où l'informatique joue un rôle clé dans l'innovation scientifique.",
+
+    "intro": "Je suis Lilian Marchebout, diplômé d'un Master Informatique, parcours Conception Logicielle à l'Université de Poitiers. J'ai commencé à m'intéresser à l'informatique au collège, en réalisant mes premiers petits programmes autour des mathématiques et de la physique. Cette curiosité m'a progressivement amené à poursuivre mes études dans le développement logiciel.",
+
+    "goal": "Aujourd'hui, je souhaite travailler dans le développement logiciel, sur des projets où je peux continuer à apprendre et résoudre des problèmes techniques.",
+
+    "interest": "Durant mon Master, je me suis particulièrement intéressé à l'algorithmique 3D et à la théorie des langages, notamment à travers un projet de ray tracing en Java. Dans mes projets personnels, je m'intéresse davantage à l'expérimentation et aux sujets qui m'intriguent, comme avec le ray tracing en C++ ou mon projet autour du Jeu de la vie.",    
+    
     "linkedin": "Vous pouvez consulter mon profil LinkedIn pour plus d'informations sur mon parcours et mes compétences."
   },
   "cv": {

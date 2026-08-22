@@ -6,15 +6,19 @@
   },
   "home": {
     "title": "My Projects",
-    "text": "These projects are solely personal projects done in my spare time; they are in no way college or school projects.",
+    "text": "Here is a selection of personal projects I worked on in my free time, among those I chose to showcase on this portfolio.",
     "viewProject": "View project"
   },
   "about": {
     "title": "About Me",
-    "intro": "I am Lilian Marchebout, a Master 1 Computer Science student, specializing in Software Design at the University of Poitiers. Since high school, I have developed a passion for computer science, which led me to specialize in backend development.",
-    "goal": "My professional goal is to work in the research sector, where I could use computer science to solve complex problems in fields such as computational biology, physical simulations, or other scientific applications.",
-    "interest": "I am particularly interested in using computer science to model and analyze complex scientific phenomena, emphasizing system efficiency and result accuracy. My ambition is to join a research project where computer science plays a key role in scientific innovation.",
-    "linkedin": "You can check my LinkedIn profile for more information about my background and skills."
+
+    "intro": "I am Lilian Marchebout, a graduate with a Master's degree in Computer Science, specializing in Software Engineering, from the University of Poitiers. I first became interested in computer science in middle school, writing my first small programs focused on mathematics and physics. This curiosity gradually led me to pursue further studies in software development.",
+
+    "goal": "Today, I am looking to work in software development, on projects where I can continue learning and solving technical problems.",
+
+    "interest": "During my Master's degree, I became particularly interested in 3D algorithms and formal language theory, notably through a ray tracing project in Java. In my personal projects, I enjoy experimenting with topics that catch my interest, such as ray tracing in C++ and my project based on Conway's Game of Life.",
+
+    "linkedin": "You can visit my LinkedIn profile for more information about my background and skills."
   },
   "cv": {
     "title": "My Resume",

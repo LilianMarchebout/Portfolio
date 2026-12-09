@@ -8,7 +8,7 @@
       "en": "A life simulation project inspired by John Horton Conway's Game of Life, aiming to extend it in various ways."
     },
     "image": "images/lifegame.png",
-    "tags": ["Simulation", "C++", "Algorithmique"],
+    "tags": ["Simulation", "C++", "Algorithmic"],
     "year": 2024
   },
   {
@@ -32,7 +32,7 @@
       "en": "A project that recreates the board game Love Letter for console play and statistics tracking."
     },
     "image": "images/loveletter.jpg",
-    "tags": ["Java", "Jeu", "Statistiques"], 
+    "tags": ["Java", "Game", "Statistics"], 
     "year": 2024
   },
   {
@@ -68,7 +68,7 @@
       "en": "An interactive web application to visualize Stardew Valley's crafting and cooking recipe networks, making navigation between ingredients and finished products easier."
     },
     "image": "images/stardew.png",
-    "tags": ["Jeu", "Graphe", "Web"],
+    "tags": ["Game", "Graph", "Web"],
     "year": 2025
   },
   {
@@ -80,7 +80,7 @@
       "en": "A chess game project that can be played over a local network."
     },
     "image": "images/chess2.png",
-    "tags": ["C", "Réseau", "Jeu", "SDL"],
+    "tags": ["C", "Network", "Game", "SDL"],
     "year": 2023
   },
   {

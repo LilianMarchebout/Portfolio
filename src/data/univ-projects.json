@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ophelia",
+    "title": "Ophelia",
+    "url": "https://gitlab.com/Nalil10/ophelia",
+    "description": {
+      "fr": "Ophelia est un outil expérimental multiplateforme conçu pour aider les développeurs en situation de handicap en leur permettant de coder sans utiliser leurs mains, grâce à la dictée de code.",
+      "en": "Ophelia is a cross-platform experimental tool designed to help developers with disabilities by enabling hands-free coding through code dictation."
+    },
+    "image": "images/ophelia_logo_inkscape.svg",
+    "tags": ["Voice Coding", "Whisper", "Research"],
+    "year": 2025
+  },
+  {
+    "id": "syllogism",
+    "title": "Syllogism",
+    "url": "https://gitlab.com/ryskain03/syllogism",
+    "description": {
+      "fr": "Un projet universitaire portant sur la résolution de syllogismes, mettant en œuvre des mécanismes de logique et de raisonnement pour déterminer la validité d'arguments.",
+      "en": "A university project focused on syllogism solving, using logical reasoning mechanisms to determine the validity of arguments."
+    },
+    "image": "images/syllogism.png",
+    "tags": ["Logic", "Rules", "TypeScript"],
+    "year": 2024
+  },
+  {
+    "id": "symphony",
+    "title": "Symphony",
+    "url": "https://github.com/LilianMarchebout/Symphony",
+    "description": {
+      "fr": "Un projet réalisé dans le cadre d'un TP universitaire visant à découvrir et mettre en pratique le framework Symfony à travers le développement d'une application web.",
+      "en": "A university assignment project aimed at discovering and practicing the Symfony framework through the development of a web application."
+    },
+    "image": "images/symphony.png",
+    "tags": ["Symphony", "PHP", "Twing"],
+    "year": 2024
+  }
+]

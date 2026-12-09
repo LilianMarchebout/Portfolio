@@ -19,6 +19,13 @@ function Navbar({ currentPage, setCurrentPage }) {
                         </a>
                         <a
                             href="#"
+                            onClick={(e) => { e.preventDefault(); setCurrentPage('univ-projects'); }}
+                            className={currentPage === 'univ-projects' ? 'active' : ''}
+                        >
+                            {t('nav.univ-projects')}
+                        </a>
+                        <a
+                            href="#"
                             onClick={(e) => { e.preventDefault(); setCurrentPage('about'); }}
                             className={currentPage === 'about' ? 'active' : ''}
                         >

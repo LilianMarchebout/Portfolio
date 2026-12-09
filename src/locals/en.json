@@ -1,6 +1,7 @@
 {
   "nav": {
     "projects": "Projects",
+    "univ-projects": "University Projects",
     "about": "About",
     "cv": "Resume"
   },
@@ -8,6 +9,10 @@
     "title": "My Projects",
     "text": "Here is a selection of personal projects I worked on in my free time, among those I chose to showcase on this portfolio.",
     "viewProject": "View project"
+  },
+    "univ-projects": {
+    "title": "University Projects",
+    "text": "Here is a selection of university projects I worked on during my studies."
   },
   "about": {
     "title": "About Me",

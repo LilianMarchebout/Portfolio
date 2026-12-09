@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1080"
+   height="1080"
+   viewBox="0 0 1080 1080"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   sodipodi:docname="logo.svg"
+   inkscape:export-filename="Desktop/logo_gitlab.png"
+   inkscape:export-xdpi="17.066668"
+   inkscape:export-ydpi="17.066668"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1">Ophelia Logo</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="0.31470213"
+     inkscape:cx="591.03509"
+     inkscape:cy="414.67785"
+     inkscape:window-width="1376"
+     inkscape:window-height="786"
+     inkscape:window-x="63"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="logo_ophelia_bw"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:none">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:40;stroke-linejoin:round"
+       id="rect1"
+       width="1077.4723"
+       height="1077.4723"
+       x="-1085.7709"
+       y="0.54767758"
+       transform="scale(-1,1)"
+       inkscape:label="background" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:39.4472;stroke-linejoin:round"
+       d="m 283.25084,-1.8189376 c 0,0 -26.48823,296.4731376 137.44312,296.4373376 L 1088.5043,294.47259 1086.3185,-2.1857519 2.1857521,-0.06000578 -2.1857479,1081.947 291.735,1082.0929 Z"
+       id="path1"
+       sodipodi:nodetypes="cscccccc"
+       inkscape:label="hair" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path7"
+       cx="198.00441"
+       cy="573.4856"
+       r="150"
+       inkscape:label="ear" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="circle7"
+       sodipodi:type="arc"
+       sodipodi:cx="198.00441"
+       sodipodi:cy="573.4856"
+       sodipodi:rx="90"
+       sodipodi:ry="90"
+       sodipodi:start="2.443461"
+       sodipodi:end="5.0614548"
+       sodipodi:arc-type="arc"
+       d="M 129.06041,631.33648 A 90,90 0 0 1 124.28073,521.86372 90,90 0 0 1 228.78622,488.91326"
+       sodipodi:open="true"
+       inkscape:label="ear_lobe" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:400px;line-height:0.6;font-family:Outfit;-inkscape-font-specification:'Outfit Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:34.9486;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="-1183.0339"
+       y="558.85327"
+       id="text8"
+       transform="scale(-0.85987399,1.1629611)"
+       inkscape:label="eye_right"><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         x="-1183.0339"
+         y="558.85327"
+         style="font-size:400px;stroke-width:34.9486">&gt;</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:400px;line-height:0.6;font-family:Outfit;-inkscape-font-specification:'Outfit Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:34.9486;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="-740.75946"
+       y="563.00354"
+       id="text8-1"
+       transform="scale(-0.85987399,1.1629611)"
+       inkscape:label="eye_left"><tspan
+         sodipodi:role="line"
+         id="tspan8-9"
+         x="-740.75946"
+         y="563.00354"
+         style="font-size:400px;stroke-width:34.9486">&lt;</tspan></text>
+    <path
+       style="display:inline;fill:none;fill-opacity:1;stroke:#000000;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path8"
+       sodipodi:type="arc"
+       sodipodi:cx="759.84595"
+       sodipodi:cy="649.11475"
+       sodipodi:rx="150"
+       sodipodi:ry="150"
+       sodipodi:start="1.3962634"
+       sodipodi:end="2.7925268"
+       sodipodi:arc-type="arc"
+       d="M 785.89317,796.83591 A 150,150 0 0 1 618.89205,700.41777"
+       sodipodi:open="true"
+       inkscape:label="mouth" />
+  </g>
+  <g
+     inkscape:label="logo_ophelia"
+     inkscape:groupmode="layer"
+     id="g4"
+     style="display:inline">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:40;stroke-linejoin:round"
+       id="rect2"
+       width="1077.4723"
+       height="1077.4723"
+       x="-1085.7709"
+       y="0.54767758"
+       transform="scale(-1,1)"
+       inkscape:label="background" />
+    <path
+       style="fill:#1e2033;fill-opacity:1;stroke:none;stroke-width:39.4472;stroke-linejoin:round"
+       d="m 283.25084,-1.8189376 c 0,0 -26.48823,296.4731376 137.44312,296.4373376 L 1088.5043,294.47259 1086.3185,-2.1857519 0.12053522,0.12774121 -2.1857479,1081.947 291.735,1082.0929 Z"
+       id="path2"
+       sodipodi:nodetypes="cscccccc"
+       inkscape:label="hair" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="circle2"
+       cx="198.00441"
+       cy="573.4856"
+       r="150"
+       inkscape:label="ear" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#1e2033;stroke-width:38;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path3"
+       sodipodi:type="arc"
+       sodipodi:cx="198.00441"
+       sodipodi:cy="573.4856"
+       sodipodi:rx="90"
+       sodipodi:ry="90"
+       sodipodi:start="2.443461"
+       sodipodi:end="5.0614548"
+       sodipodi:arc-type="arc"
+       d="M 129.06041,631.33648 A 90,90 0 0 1 124.28073,521.86372 90,90 0 0 1 228.78622,488.91326"
+       sodipodi:open="true"
+       inkscape:label="ear_lobe" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:400px;line-height:0.6;font-family:Outfit;-inkscape-font-specification:'Outfit Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1e2033;fill-opacity:1;stroke:none;stroke-width:34.9486;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="-1183.0339"
+       y="558.85327"
+       id="text3"
+       transform="scale(-0.85987399,1.1629611)"
+       inkscape:label="eye_right"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="-1183.0339"
+         y="558.85327"
+         style="font-size:400px;fill:#1e2033;fill-opacity:1;stroke-width:34.9486">&gt;</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:400px;line-height:0.6;font-family:Outfit;-inkscape-font-specification:'Outfit Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1e2033;fill-opacity:1;stroke:none;stroke-width:34.9486;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="-740.75946"
+       y="563.00354"
+       id="text4"
+       transform="scale(-0.85987399,1.1629611)"
+       inkscape:label="eye_left"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         x="-740.75946"
+         y="563.00354"
+         style="font-size:400px;fill:#1e2033;fill-opacity:1;stroke-width:34.9486">&lt;</tspan></text>
+    <path
+       style="display:inline;fill:none;fill-opacity:1;stroke:#1e2033;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path4"
+       sodipodi:type="arc"
+       sodipodi:cx="759.84595"
+       sodipodi:cy="649.11475"
+       sodipodi:rx="150"
+       sodipodi:ry="150"
+       sodipodi:start="1.3962634"
+       sodipodi:end="2.7925268"
+       sodipodi:arc-type="arc"
+       d="M 785.89317,796.83591 A 150,150 0 0 1 618.89205,700.41777"
+       sodipodi:open="true"
+       inkscape:label="mouth" />
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Ophelia Logo</dc:title>
+        <dc:date>02/06/2025</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Paul Caillé</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>CC BY</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-nc/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-nc/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:prohibits
+           rdf:resource="http://creativecommons.org/ns#CommercialUse" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

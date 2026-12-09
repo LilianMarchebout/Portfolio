@@ -1,6 +1,6 @@
 import { useLanguage } from '../contexts/LanguageContext'
 
-function ProjectCard({ title, description, image, url, tags = [] }) {
+function ProjectCard({ title, description, image, url, year, tags = [] }) {
     const { language } = useLanguage()
 
     // Gère les descriptions multilingues
@@ -23,7 +23,10 @@ function ProjectCard({ title, description, image, url, tags = [] }) {
             </div>
 
             <div className="project-content">
-                <h3 className="project-title">{title}</h3>
+                <div className="project-header">
+                    <h3 className="project-title">{title}</h3>
+                    <span className="project-year">{year}</span>
+                </div>
 
                 {tags.length > 0 && (
                     <div className="project-tags">

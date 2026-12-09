@@ -8,7 +8,8 @@
       "en": "A life simulation project inspired by John Horton Conway's Game of Life, aiming to extend it in various ways."
     },
     "image": "images/lifegame.png",
-    "tags": ["Simulation", "C++", "Algorithmique"]
+    "tags": ["Simulation", "C++", "Algorithmique"],
+    "year": 2024
   },
   {
     "id": "raytracing",
@@ -19,7 +20,8 @@
       "en": "A personal C++ project of a physically-based ray tracing engine, simulating light transport to generate realistic images from 3D scenes."
     },
     "image": "images/raytracing.png",
-    "tags": ["C++", "ImGui", "Raytracing", "GLSL"]
+    "tags": ["C++", "ImGui", "Raytracing", "GLSL"],
+    "year": 2025
   },
   {
     "id": "loveletter",
@@ -30,7 +32,8 @@
       "en": "A project that recreates the board game Love Letter for console play and statistics tracking."
     },
     "image": "images/loveletter.jpg",
-    "tags": ["Java", "Jeu", "Statistiques"]
+    "tags": ["Java", "Jeu", "Statistiques"], 
+    "year": 2024
   },
   {
     "id": "bzzzzzzzz",
@@ -41,7 +44,20 @@
       "en": "You are a cute little bee and for some perfectly random reason (we won't say) BOOM, your wife, your son, and your territory fly away!"
     },
     "image": "images/bzzzzzzzz.png",
-    "tags": ["Game Jam", "Godot", "GDScript"]
+    "tags": ["Game Jam", "Godot", "GDScript"], 
+    "year": 2025
+  },
+  {
+    "id": "boids",
+    "title": "Boids",
+    "url": "https://gitlab.com/Nalil10/boids",
+    "description": {
+      "fr": "Un projet de simulation de vol d'oiseaux visant à reproduire le comportement d'un groupe d'oiseaux, avec chacun sa propre idée de la direction à prendre.",
+      "en": "A simulation project for bird flocking behavior, aiming to reproduce the movement patterns of a group of birds, each with their own idea of the direction to take."
+    },
+    "image": "images/boids.png",
+    "tags": ["Simulation", "C++", "SFML"],
+    "year": 2026
   },
   {
     "id": "stardew",
@@ -52,7 +68,8 @@
       "en": "An interactive web application to visualize Stardew Valley's crafting and cooking recipe networks, making navigation between ingredients and finished products easier."
     },
     "image": "images/stardew.png",
-    "tags": ["Jeu", "Graphe", "Web"]
+    "tags": ["Jeu", "Graphe", "Web"],
+    "year": 2025
   },
   {
     "id": "chess2",
@@ -63,7 +80,8 @@
       "en": "A chess game project that can be played over a local network."
     },
     "image": "images/chess2.png",
-    "tags": ["C", "Réseau", "Jeu", "SDL"]
+    "tags": ["C", "Réseau", "Jeu", "SDL"],
+    "year": 2023
   },
   {
     "id": "kartcrous",
@@ -74,7 +92,8 @@
       "en": "In a world where Olympic bases have been overturned, the illustrious Crous unveils a combat arena where athletes battle with vehicle steering wheels."
     },
     "image": "images/kart.png",
-    "tags": ["Game Jam", "Unity", "C#"]
+    "tags": ["Game Jam", "Unity", "C#"],
+    "year": 2024
   },
   {
     "id": "tennistracker",
@@ -85,7 +104,8 @@
       "en": "An Android Java application to track tennis match scores and statistics in real time, with match history and advanced stats."
     },
     "image": "images/tennistracker.png",
-    "tags": ["Java", "Android", "Sport"]
+    "tags": ["Java", "Android", "Sport"],
+    "year": 2025
   },
   {
     "id": "portfolio",
@@ -96,6 +116,7 @@
       "en": "A project to implement this website."
     },
     "image": "/images/portfolio.jpg",
-    "tags": ["React", "Vite", "Web"]
+    "tags": ["React", "Vite", "Web"],
+    "year": 2025
   }
 ]

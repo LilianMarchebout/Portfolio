@@ -17,6 +17,7 @@ function Home() {
                         description={project.description}
                         image={project.image}
                         url={project.url}
+                        year={project.year}
                         tags={project.tags}
                     />
                 ))}
